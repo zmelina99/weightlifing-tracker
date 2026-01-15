@@ -1,0 +1,133 @@
+.DetailsBox {
+  display: flex;
+  flex-direction: column;
+  background-color: #2a2a2a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  color: #fff;
+
+  @media (min-width: 768px) {
+    padding: 2rem;
+  }
+
+  &__Content {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+
+    @media (min-width: 768px) {
+      gap: 1.5rem;
+    }
+  }
+
+  &__Avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #4a9eff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    @media (min-width: 768px) {
+      width: 80px;
+      height: 80px;
+    }
+  }
+
+  &__Avatar__Initials {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #fff;
+
+    @media (min-width: 768px) {
+      font-size: 2rem;
+    }
+  }
+
+  &__Content__Data {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.75rem;
+    min-width: 0;
+
+    @media (min-width: 768px) {
+      gap: 1rem;
+    }
+
+    &__Header {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      width: 100%;
+
+      @media (min-width: 768px) {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1rem;
+      }
+    }
+
+    &__Name {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 0 0 0.5rem 0;
+      color: #fff;
+
+      @media (min-width: 768px) {
+        font-size: 1.75rem;
+      }
+    }
+
+    &__JoinDate {
+      font-size: 0.875rem;
+      font-weight: 400;
+      margin: 0;
+      color: #a0a0a0;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+
+      ion-icon {
+        font-size: 1rem;
+      }
+    }
+
+    &__Details {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      gap: 1rem;
+      margin-top: 1rem;
+
+      @media (min-width: 480px) {
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 500px;
+      }
+    }
+  }
+
+  &__Content__Level {
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin: 0;
+    color: #fff;
+    background-color: rgba(74, 158, 255, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    align-self: flex-start;
+
+    ion-icon {
+      font-size: 1rem;
+    }
+  }
+}

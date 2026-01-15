@@ -1,0 +1,65 @@
+.PersonalRecordItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2a2a2a;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  gap: 1rem;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  &__Exercise {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex: 1;
+    min-width: 0;
+
+    &__Icon {
+      font-size: 1.25rem;
+      color: #4a9eff;
+      flex-shrink: 0;
+    }
+
+    &__Name {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+    }
+  }
+
+  &__Weight {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    text-align: right;
+
+    @media (max-width: 768px) {
+      text-align: left;
+    }
+  }
+
+  &__Reps {
+    font-size: 0.875rem;
+    color: #a0a0a0;
+    text-align: right;
+
+    @media (max-width: 768px) {
+      text-align: left;
+    }
+  }
+
+  &__Date {
+    font-size: 0.875rem;
+    color: #a0a0a0;
+    white-space: nowrap;
+  }
+}
