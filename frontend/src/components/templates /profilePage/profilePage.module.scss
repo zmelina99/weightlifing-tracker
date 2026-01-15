@@ -3,8 +3,9 @@
     flex-direction: column;
     align-items: flex-start;
     padding: 1rem;
+    padding-bottom: calc(1rem + 80px); // Account for footer height
     background-color: #f9fafb;
-    min-height: calc(100vh - 80px);
+    min-height: calc(100vh - 80px); // Account for header
     gap: 1.5rem;
     overflow-y: auto;
     box-sizing: border-box;

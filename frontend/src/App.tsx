@@ -2,6 +2,7 @@ import { Redirect, Route } from "react-router-dom";
 import { IonApp, setupIonicReact } from "@ionic/react";
 import { IonReactRouter } from "@ionic/react-router";
 import Header from "./components/organisms/header/header";
+import Footer from "./components/organisms/footer/footer";
 import Feed from "./pages/Feed";
 import Stats from "./pages/Stats";
 import ProfilePage from "./components/templates /profilePage/profilePage";
@@ -55,6 +56,7 @@ const App: React.FC = () => (
       <Route exact path="/">
         <Redirect to="/feed" />
       </Route>
+      <Footer />
     </IonReactRouter>
   </IonApp>
 );
