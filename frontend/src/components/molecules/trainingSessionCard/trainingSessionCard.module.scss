@@ -1,10 +1,11 @@
 .TrainingSessionCard {
-  background-color: #2a2a2a;
+  background-color: #ffffff;
   border-radius: 12px;
   padding: 1.25rem;
   margin-bottom: 1rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
-  color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+  color: #1a1a1a;
 
   @media (min-width: 768px) {
     padding: 1.5rem;
@@ -27,7 +28,7 @@
   &__Title {
     font-size: 1.125rem;
     font-weight: 600;
-    color: #fff;
+    color: #1a1a1a;
     margin-bottom: 0.5rem;
     display: flex;
     align-items: center;
@@ -42,8 +43,8 @@
   &__PR {
     font-size: 0.75rem;
     font-weight: 600;
-    color: #4a9eff;
-    background-color: rgba(74, 158, 255, 0.2);
+    color: #1e40af;
+    background-color: rgba(30, 64, 175, 0.1);
     padding: 0.25rem 0.5rem;
     border-radius: 4px;
     display: flex;
@@ -57,13 +58,14 @@
 
   &__Date {
     font-size: 0.875rem;
-    color: #a0a0a0;
+    color: #6b7280;
     display: flex;
     align-items: center;
     gap: 0.5rem;
 
     ion-icon {
       font-size: 1rem;
+      color: #6b7280;
     }
   }
 
@@ -73,7 +75,7 @@
     align-items: flex-start;
     gap: 0.25rem;
     font-size: 0.875rem;
-    color: #a0a0a0;
+    color: #6b7280;
 
     @media (min-width: 768px) {
       align-items: flex-end;
@@ -100,16 +102,17 @@
 
   &__Exercise__Name {
     font-size: 0.875rem;
-    color: #a0a0a0;
+    color: #6b7280;
   }
 
   &__Exercise__Weight {
     font-size: 1rem;
-    color: #fff;
+    color: #1a1a1a;
 
     strong {
       font-size: 1.125rem;
       font-weight: 700;
+      color: #1e40af;
 
       @media (min-width: 768px) {
         font-size: 1.25rem;

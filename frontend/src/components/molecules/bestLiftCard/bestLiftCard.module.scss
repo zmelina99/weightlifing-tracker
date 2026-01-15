@@ -1,12 +1,13 @@
 .BestLiftCard {
   display: flex;
   flex-direction: column;
-  background-color: #2a2a2a;
+  background-color: #ffffff;
   border-radius: 12px;
   padding: 1.25rem;
   flex: 1;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
-  color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+  color: #1a1a1a;
   gap: 0.75rem;
   min-width: 0;
 
@@ -16,7 +17,7 @@
 
   &__Icon {
     font-size: 1.25rem;
-    color: #4a9eff;
+    color: #1e40af;
     margin-bottom: 0.5rem;
 
     @media (min-width: 768px) {
@@ -26,14 +27,14 @@
 
   &__Exercise {
     font-size: 0.875rem;
-    color: #a0a0a0;
+    color: #6b7280;
     font-weight: 400;
   }
 
   &__Weight {
     font-size: 1.5rem;
     font-weight: 700;
-    color: #fff;
+    color: #1e40af;
 
     @media (min-width: 768px) {
       font-size: 1.75rem;
@@ -42,7 +43,7 @@
 
   &__Date {
     font-size: 0.75rem;
-    color: #a0a0a0;
+    color: #6b7280;
     font-weight: 400;
   }
 }

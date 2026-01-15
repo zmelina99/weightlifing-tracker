@@ -53,7 +53,7 @@ const weeklyVolumeData: BarChartDataPoint[] = [
 const liftProgressData: LineChartSeries[] = [
   {
     name: "Squat",
-    color: "#4a9eff",
+    color: "#1e40af",
     data: [
       { date: new Date(2024, 9, 1), value: 350 },
       { date: new Date(2024, 10, 1), value: 375 },
@@ -62,7 +62,7 @@ const liftProgressData: LineChartSeries[] = [
   },
   {
     name: "Bench",
-    color: "#4ade80",
+    color: "#3b82f6",
     data: [
       { date: new Date(2024, 9, 1), value: 275 },
       { date: new Date(2024, 10, 1), value: 295 },
@@ -71,7 +71,7 @@ const liftProgressData: LineChartSeries[] = [
   },
   {
     name: "Deadlift",
-    color: "#fb923c",
+    color: "#2563eb",
     data: [
       { date: new Date(2024, 9, 1), value: 425 },
       { date: new Date(2024, 10, 1), value: 455 },

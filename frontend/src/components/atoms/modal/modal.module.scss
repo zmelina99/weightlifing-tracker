@@ -1,0 +1,53 @@
+.Modal {
+  --background: #ffffff;
+  --color: #1a1a1a;
+
+  &--small {
+    --width: 90%;
+    --max-width: 400px;
+  }
+
+  &--medium {
+    --width: 90%;
+    --max-width: 600px;
+  }
+
+  &--large {
+    --width: 90%;
+    --max-width: 800px;
+  }
+
+  &--fullscreen {
+    --width: 100%;
+    --max-width: 100%;
+  }
+
+  &__Content {
+    --background: #ffffff;
+    --color: #1a1a1a;
+  }
+}
+
+// Override Ionic styles for light theme
+ion-modal {
+  --background: #ffffff;
+  --backdrop-opacity: 0.5;
+}
+
+// Blur the backdrop
+ion-modal::part(backdrop) {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.3);
+}
+
+ion-toolbar {
+  --background: #ffffff;
+  --color: #1a1a1a;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+ion-content {
+  --background: #ffffff;
+  --color: #1a1a1a;
+}

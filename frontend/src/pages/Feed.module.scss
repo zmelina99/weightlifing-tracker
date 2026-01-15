@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: column;
   padding: 1rem;
-  background-color: #1a1a1a;
+  background-color: #f9fafb;
   min-height: calc(100vh - 80px);
   gap: 1.5rem;
   overflow-y: auto;
@@ -22,7 +22,7 @@
   &__Title {
     font-size: 1.75rem;
     font-weight: 700;
-    color: #fff;
+    color: #1a1a1a;
     margin: 0;
 
     @media (min-width: 768px) {
@@ -32,7 +32,7 @@
 
   &__Subtitle {
     font-size: 0.875rem;
-    color: #a0a0a0;
+    color: #6b7280;
     margin: 0;
 
     @media (min-width: 768px) {

@@ -112,10 +112,10 @@ export const LineChart = ({
             <AxisLeft
               scale={yScale}
               tickFormat={yAxisFormat || defaultYFormat}
-              stroke="#a0a0a0"
-              tickStroke="#a0a0a0"
+              stroke="#9ca3af"
+              tickStroke="#9ca3af"
               tickLabelProps={{
-                fill: "#a0a0a0",
+                fill: "#6b7280",
                 fontSize: 12,
                 textAnchor: "end",
                 dy: "0.33em",
@@ -124,11 +124,11 @@ export const LineChart = ({
             <AxisBottom
               top={yMax}
               scale={xScale}
-              stroke="#a0a0a0"
-              tickStroke="#a0a0a0"
+              stroke="#9ca3af"
+              tickStroke="#9ca3af"
               tickFormat={xAxisFormat || defaultXFormat}
               tickLabelProps={{
-                fill: "#a0a0a0",
+                fill: "#6b7280",
                 fontSize: 12,
                 textAnchor: "middle",
               }}

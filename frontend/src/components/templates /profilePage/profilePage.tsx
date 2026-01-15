@@ -29,17 +29,17 @@ const profileData = {
 
 const bestLifts = [
   {
-    exercise: "Deadlift",
+    exercise: "Clean",
     weight: "495 lbs",
     date: "Dec 16, 2025",
   },
   {
-    exercise: "Squat",
+    exercise: "Snatch",
     weight: "405 lbs",
     date: "Dec 14, 2025",
   },
   {
-    exercise: "Bench Press",
+    exercise: "Back Squat",
     weight: "315 lbs",
     date: "Dec 18, 2025",
   },
